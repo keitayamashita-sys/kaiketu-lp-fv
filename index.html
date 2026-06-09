@@ -412,6 +412,150 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       font-size: 28px;
       font-weight: 800;
     }
+    /* --- 静的FVヒーロー --- */
+    .kv-hero-title {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    /* eyebrow：先細りライン＋ドット */
+    #kvStepHero .kv-hero-lead {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: #0a2547;
+      margin-bottom: 4px;
+    }
+    #kvStepHero .kv-hero-lead-txt {
+      font-size: clamp(14px, 4vw, 17px);
+      font-weight: 800;
+      letter-spacing: 2px;
+      padding-left: 2px; /* 字間ぶんの視覚補正 */
+      white-space: nowrap;
+    }
+    /* 大きな件数 */
+    #kvStepHero .kv-hero-bignum {
+      display: flex;
+      justify-content: center;
+      align-items: baseline;
+      flex-wrap: nowrap;
+      gap: 4px;
+      margin: 4px 0 12px;
+    }
+    #kvStepHero .kv-bignum-figure {
+      font-family: 'Roboto', sans-serif;
+      font-size: clamp(44px, 13vw, 66px);
+      font-weight: 800;
+      line-height: 0.95;
+      letter-spacing: -1.5px;
+      color: #0a4fb0; /* フォールバック */
+      background: linear-gradient(180deg, #2a8fff 0%, #0a4fb0 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 6px 20px rgba(10,79,176,0.18);
+    }
+    #kvStepHero .kv-bignum-unit {
+      font-size: clamp(19px, 5.6vw, 26px);
+      font-weight: 800;
+      color: #0a2547;
+    }
+    #kvStepHero .kv-hero-headline {
+      font-size: clamp(22px, 6.8vw, 32px);
+      font-weight: 900;
+      line-height: 1.3;
+      letter-spacing: 1px;
+      color: #0a2547;
+      margin: 6px 0 10px;
+    }
+    /* 職種から探せる：検索窓（下部の絞り込みUIとトンマナ統一） */
+    #kvStepHero .kv-hero-filter {
+      max-width: 360px;
+      margin: 2px auto 22px;
+      text-align: left;
+    }
+    #kvStepHero .kv-hero-chip {
+      font-size: 12px;
+      font-weight: 700;
+      color: #0074d9;
+      background: #fff;
+      border: 1.5px solid #cfe1ff;
+      border-radius: 999px;
+      padding: 7px 14px;
+      cursor: pointer;
+      transition: background .2s, color .2s, border-color .2s, transform .1s;
+      -webkit-tap-highlight-color: transparent;
+    }
+    #kvStepHero .kv-hero-chip:hover,
+    #kvStepHero .kv-hero-chip:active {
+      color: #fff;
+      background: linear-gradient(135deg, #2a8fff 0%, #0a4fb0 100%);
+      border-color: #0a4fb0;
+      transform: translateY(-1px);
+    }
+    #kvStepHero .kv-hero-lead-line {
+      display: inline-block;
+      width: clamp(28px, 12vw, 52px);
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, rgba(21,101,216,0) 0%, #2a8fff 100%);
+    }
+    #kvStepHero .kv-hero-lead-line--r {
+      background: linear-gradient(90deg, #2a8fff 0%, rgba(21,101,216,0) 100%);
+    }
+    /* 件数：大きく・締まりのあるタイポ */
+    #kvStepHero .kv-hero-count {
+      display: flex;
+      justify-content: center;
+      align-items: baseline;
+      flex-wrap: nowrap;
+      gap: 4px;
+      max-width: 100%;
+      margin-bottom: 10px;
+    }
+    #kvStepHero .kv-count-num {
+      font-size: clamp(48px, 15vw, 76px);
+      font-weight: 800;
+      letter-spacing: -2px;
+      line-height: 0.95;
+    }
+    #kvStepHero .kv-count-unit {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 1px;
+      line-height: 1;
+      white-space: nowrap;
+      color: #0a2547;
+    }
+    #kvStepHero .kv-count-unit b,
+    #kvStepHero .kv-count-unit small {
+      font-size: clamp(17px, 5vw, 22px);
+      font-weight: 800;
+      color: #0a2547;
+    }
+    /* 数字下のアクセントバー */
+    #kvStepHero .kv-hero-accent {
+      width: 64px;
+      height: 4px;
+      margin: 0 auto 16px;
+      border-radius: 4px;
+      background: linear-gradient(90deg, #2a8fff 0%, #0a4fb0 100%);
+      box-shadow: 0 3px 10px rgba(10,79,176,0.3);
+    }
+    /* サブ：チップ風 */
+    #kvStepHero .kv-hero-sub {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: clamp(14px, 4vw, 17px);
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: #0a4fb0;
+      margin-bottom: 22px;
+    }
+    #kvStepHero .kv-hero-sub-ico {
+      font-size: 0.95em;
+    }
     .kv-result-message {
       color: #0a2547;
       font-size: 15px;
@@ -2916,99 +3060,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="kv-bg-glow"></div>
   <div class="kv-inner">
 
-    <!-- STEP 1: 質問 -->
-    <div class="kv-step kv-step--question is-active" id="kvStepQuestion">
-      <div class="kv-eyebrow"><span class="kv-eyebrow-line"></span>あと2問回答するだけ<span class="kv-eyebrow-line"></span></div>
-      <h1 class="kv-q-title">
-        <span class="kv-q-em">年収100万円UP</span>目指せる<br>
-        求人数を今すぐ調べる！
-      </h1>
-      <div class="kv-q-options">
-        <button type="button" class="kv-q-btn" data-experience="none">
-          <span class="kv-q-btn-icon">🌱</span>
-          <span class="kv-q-btn-text">
-            <span class="kv-q-btn-main">営業未経験</span>
-            <span class="kv-q-btn-sub">これから営業に挑戦したい</span>
-          </span>
-          <span class="kv-q-btn-arrow">›</span>
+    <!-- 静的FV：1枚のヒーロー -->
+    <div class="kv-step kv-step--result is-active" id="kvStepHero">
+      <div class="kv-hero-lead"><span class="kv-hero-lead-line"></span><span class="kv-hero-lead-txt">営業の求人</span><span class="kv-hero-lead-line kv-hero-lead-line--r"></span></div>
+      <div class="kv-hero-bignum"><span class="kv-bignum-figure">10,000</span><span class="kv-bignum-unit">件以上</span></div>
+      <h1 class="kv-hero-headline">職種から探せる</h1>
+      <div class="kv-hero-filter">
+        <button type="button" class="pick-filter-toggle" id="kvFilterToggle" aria-expanded="false" aria-controls="kvFilterChips">
+          <span>🔍 カテゴリ（職種）で探す</span>
+          <span class="pick-filter-caret">▼</span>
         </button>
-        <button type="button" class="kv-q-btn" data-experience="experienced">
-          <span class="kv-q-btn-icon">💼</span>
-          <span class="kv-q-btn-text">
-            <span class="kv-q-btn-main">営業経験者</span>
-            <span class="kv-q-btn-sub">営業経験あり・キャリアアップ</span>
-          </span>
-          <span class="kv-q-btn-arrow">›</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- STEP 2: 年収帯 -->
-    <div class="kv-step kv-step--income" id="kvStepIncome">
-      <div class="kv-eyebrow"><span class="kv-eyebrow-line"></span>あと1問で求人数がわかります<span class="kv-eyebrow-line"></span></div>
-      <h2 class="kv-q-title">
-        現在の<span class="kv-q-em">年収帯</span>を<br>教えてください 💰
-      </h2>
-      <p class="kv-q-sub">※おおよそで大丈夫です！</p>
-      <div class="kv-q-options kv-income-options">
-        <button type="button" class="kv-q-btn kv-income-btn" data-income="300">
-          <span class="kv-income-emoji">💴</span>
-          <span class="kv-q-btn-main">〜300万円</span>
-          <span class="kv-q-btn-arrow">›</span>
-        </button>
-        <button type="button" class="kv-q-btn kv-income-btn" data-income="300-400">
-          <span class="kv-income-emoji">💴</span>
-          <span class="kv-q-btn-main">300〜400万円</span>
-          <span class="kv-q-btn-arrow">›</span>
-        </button>
-        <button type="button" class="kv-q-btn kv-income-btn" data-income="400-500">
-          <span class="kv-income-emoji">💴</span>
-          <span class="kv-q-btn-main">400〜500万円</span>
-          <span class="kv-q-btn-arrow">›</span>
-        </button>
-        <button type="button" class="kv-q-btn kv-income-btn" data-income="500-600">
-          <span class="kv-income-emoji">💴</span>
-          <span class="kv-q-btn-main">500〜600万円</span>
-          <span class="kv-q-btn-arrow">›</span>
-        </button>
-        <button type="button" class="kv-q-btn kv-income-btn" data-income="600">
-          <span class="kv-income-emoji">💎</span>
-          <span class="kv-q-btn-main">600万円以上</span>
-          <span class="kv-q-btn-arrow">›</span>
-        </button>
-      </div>
-      <button type="button" class="kv-result-back" id="kvBackToQ">‹ 経験を選び直す</button>
-    </div>
-
-    <!-- STEP 3: 結果 -->
-    <div class="kv-step kv-step--result" id="kvStepResult">
-      <!-- 選択内容サマリー -->
-      <div class="kv-result-selection">
-        <span class="kv-selection-chip" id="kvSelExp">未経験</span>
-        <span class="kv-selection-x">×</span>
-        <span class="kv-selection-chip" id="kvSelIncome">現在 〜300万円</span>
-      </div>
-      <!-- 年収アップ訴求（選択に応じて変化） -->
-      <div class="kv-result-uplift">
-        <span class="kv-uplift-now">いまの年収 <b id="kvNowIncome">〜300万円</b></span>
-        <span class="kv-uplift-arrow">▶</span>
-        <span class="kv-uplift-target"><b id="kvTargetIncome">400万円以上</b>も目指せる</span>
-      </div>
-
-      <div class="kv-result-eyebrow">あなたに合う営業求人は</div>
-      <div class="kv-result-count">
-        <span class="kv-count-num" id="kvCountNum">0</span>
-        <span class="kv-count-unit">件</span>
-      </div>
-      <div class="kv-result-meta">
-        <div class="kv-result-meta-item">
-          <span class="kv-result-meta-val">90<small>%+</small></span>
-          <span class="kv-result-meta-label">書類通過率</span>
-        </div>
-        <div class="kv-result-meta-divider"></div>
-        <div class="kv-result-meta-item">
-          <span class="kv-result-meta-val">+100<small>万</small></span>
-          <span class="kv-result-meta-label">平均年収UP</span>
+        <div class="pick-filter-chips" id="kvFilterChips" hidden>
+          <button type="button" class="kv-hero-chip" data-filter="一般営業・新規開拓営業">一般営業・新規開拓営業</button>
+          <button type="button" class="kv-hero-chip" data-filter="インサイドセールス">インサイドセールス</button>
+          <button type="button" class="kv-hero-chip" data-filter="フィールドセールス">フィールドセールス</button>
+          <button type="button" class="kv-hero-chip" data-filter="既存営業・ルート営業">既存営業・ルート営業</button>
+          <button type="button" class="kv-hero-chip" data-filter="カスタマーサクセス">カスタマーサクセス</button>
+          <button type="button" class="kv-hero-chip" data-filter="カスタマーサポート">カスタマーサポート</button>
+          <button type="button" class="kv-hero-chip" data-filter="代理店営業・パートナーセールス">代理店営業・パートナーセールス</button>
+          <button type="button" class="kv-hero-chip" data-filter="営業企画・営業推進">営業企画・営業推進</button>
+          <button type="button" class="kv-hero-chip" data-filter="営業管理職・マネージャー">営業管理職・マネージャー</button>
+          <button type="button" class="kv-hero-chip" data-filter="技術営業・専門営業">技術営業・専門営業</button>
         </div>
       </div>
 
@@ -3085,8 +3157,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
 
       <button type="button" class="kv-result-cta" id="kvShowMore">
-        <span class="kv-result-cta-main">非公開オススメ求人を見てみる</span>
-        <span class="kv-result-cta-sub">おすすめの求人はこちら</span>
+        <span class="kv-result-cta-main">求人を今すぐチェック</span>
+        <span class="kv-result-cta-sub">あなたに合う求人はこちら</span>
       </button>
     </div>
 
@@ -3094,7 +3166,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- 以下のLP本体は、質問に回答するまで非表示 -->
-<div id="lpBody" class="lp-body" hidden>
+<div id="lpBody" class="lp-body">
 
 <!-- COMPANY LOGOS MARQUEE -->
 <section class="logos-section">
@@ -3694,157 +3766,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </script>
 
 <script>
-// === KV Question -> Count-up -> Reveal LP body ===
+// === 静的FV：CTAでLP本体を解放してスクロール ===
 (function () {
-  // 経験 × 年収帯 ごとの表示求人数
-  const COUNTS = {
-    none: {        // 未経験求人
-      '300':     8529,
-      '300-400': 4187,
-      '400-500': 1342,
-      '500-600': 276,
-      '600':     142
-    },
-    experienced: { // 経験者求人
-      '300':     11543,
-      '300-400': 8264,
-      '400-500': 4571,
-      '500-600': 1928,
-      '600':     583
-    }
-  };
-  const LABELS = {
-    none: '未経験OKの営業求人',
-    experienced: '経験を活かせる営業求人'
-  };
-  const EXP_LABELS = { none: '未経験', experienced: '経験者' };
-  const INCOME_LABELS = {
-    '300': '〜300万円',
-    '300-400': '300〜400万円',
-    '400-500': '400〜500万円',
-    '500-600': '500〜600万円',
-    '600': '600万円以上'
-  };
-  // 選択年収に応じて「目指せる年収」を変化させる（年収UP訴求）
-  const INCOME_TARGET = {
-    '300': '400万円以上',
-    '300-400': '500万円以上',
-    '400-500': '600万円以上',
-    '500-600': '700万円以上',
-    '600': '800万円以上'
-  };
-
-  const stepQ = document.getElementById('kvStepQuestion');
-  const stepI = document.getElementById('kvStepIncome');
-  const stepR = document.getElementById('kvStepResult');
-  const numEl = document.getElementById('kvCountNum');
-  const labelEl = document.getElementById('kvResultLabel');
   const lpBody = document.getElementById('lpBody');
-  const backBtn = document.getElementById('kvBack');
-  const backToQBtn = document.getElementById('kvBackToQ');
   const showMoreBtn = document.getElementById('kvShowMore');
-  const qBtns = document.querySelectorAll('.kv-q-btn:not(.kv-income-btn)');
-  const incomeBtns = document.querySelectorAll('.kv-income-btn');
-  const selExpEl = document.getElementById('kvSelExp');
-  const selIncomeEl = document.getElementById('kvSelIncome');
-  const nowIncomeEl = document.getElementById('kvNowIncome');
-  const targetIncomeEl = document.getElementById('kvTargetIncome');
-
-  let selectedExp = null;
-
-  if (!stepQ || !stepI || !stepR || !numEl || !lpBody) return;
-
-  function animateCount(target) {
-    const duration = 1400; // ms
-    const startTime = performance.now();
-    function frame(now) {
-      const t = Math.min(1, (now - startTime) / duration);
-      // ease-out cubic
-      const eased = 1 - Math.pow(1 - t, 3);
-      const value = Math.floor(eased * target);
-      numEl.textContent = value.toLocaleString();
-      if (t < 1) requestAnimationFrame(frame);
-      else numEl.textContent = target.toLocaleString();
-    }
-    requestAnimationFrame(frame);
-  }
-
-  // STEP1: 経験を選択 → 年収ステップへ
-  qBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      selectedExp = btn.dataset.experience;
-      stepQ.classList.remove('is-active');
-      stepI.classList.add('is-active');
-    });
-  });
-
-  // STEP2: 年収を選択 → 結果表示
-  incomeBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const income = btn.dataset.income;
-      const exp = selectedExp || 'none';
-      const target = (COUNTS[exp] && COUNTS[exp][income]) || 0;
-
-      // 結果ラベル
-      if (labelEl) labelEl.textContent = LABELS[exp];
-      numEl.textContent = '0';
-
-      // 選択内容サマリー（選択に応じて表記が変化）
-      if (selExpEl) selExpEl.textContent = EXP_LABELS[exp];
-      if (selIncomeEl) selIncomeEl.textContent = '現在 ' + INCOME_LABELS[income];
-
-      // 年収UP訴求（選択した年収に応じて目標年収が変化）
-      if (nowIncomeEl) nowIncomeEl.textContent = INCOME_LABELS[income];
-      if (targetIncomeEl) targetIncomeEl.textContent = INCOME_TARGET[income];
-
-      stepI.classList.remove('is-active');
-      stepR.classList.add('is-active');
-
-      // 結果表示と同時にLP本体も解放
-      lpBody.hidden = false;
-
-      // ピックアップ求人の「厳選求人」数をFVの求人数と合わせる
-      const jobStatCount = document.getElementById('jobStatCount');
-      if (jobStatCount) jobStatCount.textContent = target.toLocaleString();
-
-      // FV出し分け：選んだ年収より高い求人のみ表示＋未経験不可は営業未経験に非表示
-      const SAL_TH = {'300':300,'300-400':400,'400-500':500,'500-600':600,'600':600};
-      const th = SAL_TH[income] || 0;
-      const jcards = document.querySelectorAll('#pickList .job3-card');
-      jcards.forEach(function (c) {
-        const salmax = parseInt(c.dataset.salmax || '0', 10);
-        const hideSal = salmax <= th;
-        const hideExp = (exp === 'none' && c.dataset.expok === '0');
-        c.classList.toggle('exp-filtered-out', hideSal || hideExp);
-      });
-
-      // Start counting after fade-in begins
-      setTimeout(() => animateCount(target), 200);
-    });
-  });
-
-  // 年収ステップ → 経験選択へ戻る
-  backToQBtn?.addEventListener('click', () => {
-    stepI.classList.remove('is-active');
-    stepQ.classList.add('is-active');
-  });
-
-  // 結果 → 年収選択へ戻る
-  backBtn?.addEventListener('click', () => {
-    stepR.classList.remove('is-active');
-    stepI.classList.add('is-active');
-    lpBody.hidden = true;
-  });
+  if (!lpBody) return;
 
   showMoreBtn?.addEventListener('click', () => {
-    // LP本体はすでに表示済み。ピックアップ求人セクションへスクロールし、求人カードが見えるようにする。
-    const jobSection = document.getElementById('jobSection');
-    if (jobSection) {
-      jobSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    } else {
-      const first = lpBody.querySelector('section, .logos-section');
-      if (first) first.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    // LP本体を解放し、求人セクションへスクロール
+    lpBody.hidden = false;
+    requestAnimationFrame(() => {
+      const jobSection = document.getElementById('jobSection');
+      const target = jobSection || lpBody.querySelector('section, .logos-section');
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
   });
 })();
 </script>
@@ -3961,6 +3896,36 @@ window.JOB_DATA = [{"company": "株式会社RERISE", "overview": "2018年創業�
 
       list.classList.add('is-filtered');
       list.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  // FV検索窓：トグルで開閉
+  const kvFilterToggle = document.getElementById('kvFilterToggle');
+  const kvFilterChips  = document.getElementById('kvFilterChips');
+  if (kvFilterToggle && kvFilterChips) {
+    kvFilterToggle.addEventListener('click', function () {
+      const open = kvFilterChips.hasAttribute('hidden');
+      if (open) kvFilterChips.removeAttribute('hidden');
+      else kvFilterChips.setAttribute('hidden', '');
+      kvFilterToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  // FV検索窓の職種を選択 → 該当カテゴリで絞り込み＆実際の求人一覧へスクロール
+  document.querySelectorAll('.kv-hero-chip').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const f = btn.dataset.filter;
+      const lp = document.getElementById('lpBody');
+      if (lp) lp.hidden = false;
+      // 下部の絞り込みUIも開いて選択カテゴリをアクティブ表示
+      if (chipWrap && chipWrap.hasAttribute('hidden')) {
+        chipWrap.removeAttribute('hidden');
+        if (toggle) toggle.setAttribute('aria-expanded', 'true');
+      }
+      const chip = document.querySelector('.pick-chip[data-filter="' + f + '"]');
+      const js = document.getElementById('jobSection');
+      if (js) js.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (chip) setTimeout(function () { chip.click(); }, 400);
     });
   });
 })();
